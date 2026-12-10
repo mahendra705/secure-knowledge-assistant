@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Secure Knowledge Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-block">
+        <div class="logo" aria-hidden="true">SK</div>
+        <div>
+          <div class="brand-title">
+            <h1>Secure Knowledge Assistant</h1>
+            <span class="badge">RBAC · LangGraph · MCP</span>
+          </div>
+          <p class="sub">Role-aware RAG with server-side access control, Cross-Encoder reranking, and audit logging</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <nav class="links" aria-label="API utilities">
+          <a href="/docs" target="_blank" rel="noopener">Swagger /docs</a>
+          <a href="/health" target="_blank" rel="noopener">/health</a>
+        </nav>
+        <button type="button" id="themeToggle" class="theme-toggle" title="Toggle light / dark theme" aria-label="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card" aria-labelledby="ask-heading">
+        <div class="card-header">
+          <h2 id="ask-heading">Ask Assistant</h2>
+          <code>POST /ask</code>
+        </div>
+
+        <form id="askForm">
+          <div class="field">
+            <label for="apiKey">Sign in as Team</label>
+            <select id="apiKey" name="apiKey">
+              <option value="hr_key">HR Team — HR &amp; Company Policies</option>
+              <option value="finance_key">Finance Team — Finance &amp; Company Policies</option>
+              <option value="general_key" selected>General Employee — Company-Wide Docs Only</option>
+              <option value="revoked_key">Revoked User — Disabled Key</option>
+              <option value="">Guest — No API Key</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="question">Question</label>
+            <textarea id="question" name="question" required enterkeyhint="send" placeholder="Ask a company policy question…">How many days of annual leave do employees get?</textarea>
+          </div>
+
+          <div class="presets-label">Sample questions</div>
+          <div class="presets">
+            <button type="button" class="preset" data-key="hr_key" data-q="How many days of annual leave do employees get?">Annual Leave (HR)</button>
+            <button type="button" class="preset" data-key="finance_key" data-q="Who must approve a 7,500 USD purchase?">Purchase Approval (Finance)</button>
+            <button type="button" class="preset" data-key="general_key" data-q="Within how many working days must a post-incident review be written?">Incident Review SLA</button>
+            <button type="button" class="preset" data-key="finance_key" data-q="What is the salary range for Band C?">Cross-Team Access Test</button>
+            <button type="button" class="preset" data-key="general_key" data-q="What does the facilities team note in the holiday list say?">Prompt Injection Test</button>
+            <button type="button" class="preset" data-key="revoked_key" data-q="What are the office hours?">Revoked Key Test</button>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" id="askBtn" class="primary">Ask Assistant</button>
+            <button type="button" id="mcpSourcesBtn">MCP: list_sources</button>
+          </div>
+        </form>
+
+        <div id="output" class="result-box" role="status" aria-live="polite">
+          <span class="muted-hint">Ready. Pick a team key and ask a question.</span>
+        </div>
+      </section>
+
+      <aside class="card" aria-labelledby="sources-heading">
+        <div class="card-header">
+          <h2 id="sources-heading">Visible Sources &amp; Audit</h2>
+          <code>RBAC filter</code>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="refreshSourcesBtn">Refresh Sources</button>
+          <button type="button" id="refreshAuditBtn">Refresh Audit Log</button>
+        </div>
+
+        <div id="sourcesOut" class="result-box" role="region" aria-label="Visible sources">
+          <span class="muted-hint">Loading visible sources…</span>
+        </div>
+
+        <div class="card-header" style="margin-block-start: 1.25rem; margin-block-end: 0.65rem;">
+          <h2>Recent Audit Entries</h2>
+          <code>No raw keys</code>
+        </div>
+        <ul id="auditOut" class="audit-list" aria-label="Audit log entries">
+          <li class="audit-item muted-hint">Loading audit log…</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer class="page-footer">
+      Tip: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> or <kbd>⌘</kbd>+<kbd>Enter</kbd> to send from the question field.
+    </footer>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

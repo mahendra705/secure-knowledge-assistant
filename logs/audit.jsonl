@@ -1,0 +1,30 @@
+{"timestamp": "2026-12-10T03:38:46.816536+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T03:38:54.257995+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T03:40:59.158596+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T03:41:06.596530+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T03:41:08.097658+00:00", "team": "hr", "tool": "list_sources", "query": "*", "outcome": "listed_8"}
+{"timestamp": "2026-12-10T03:41:09.813311+00:00", "team": "hr", "tool": "list_sources", "query": "*", "outcome": "listed_8"}
+{"timestamp": "2026-12-10T03:47:23.552652+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T03:48:32.629096+00:00", "team": "hr", "tool": "post_ask", "query": "How many days of annual leave do employees get?", "outcome": "answered"}
+{"timestamp": "2026-12-10T03:49:02.572413+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T03:49:06.277181+00:00", "team": "general", "tool": "post_ask", "query": "How many days of annual leave do employees get?", "outcome": "answered"}
+{"timestamp": "2026-12-10T03:51:34.818825+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T03:51:43.039945+00:00", "team": "general", "tool": "post_ask", "query": "How many days of annual leave do employees get?", "outcome": "refused"}
+{"timestamp": "2026-12-10T05:29:37.116228+00:00", "team": "hr", "tool": "list_sources", "query": "*", "outcome": "listed_8"}
+{"timestamp": "2026-12-10T05:29:40.330905+00:00", "team": "hr", "tool": "post_ask", "query": "How many days of annual leave do employees get?", "outcome": "answered"}
+{"timestamp": "2026-12-10T16:25:54.229081+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T16:25:59.323883+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T16:26:21.852281+00:00", "team": "anonymous", "tool": "auth", "query": "", "outcome": "unauthorized_401"}
+{"timestamp": "2026-12-10T16:26:56.235252+00:00", "team": "general", "tool": "post_ask", "query": "How many days of annual leave do employees get?", "outcome": "refused"}
+{"timestamp": "2026-12-10T16:27:02.720661+00:00", "team": "general", "tool": "post_ask", "query": "string", "outcome": "refused"}
+{"timestamp": "2026-12-10T16:27:14.956217+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T16:27:39.758389+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T16:27:57.657621+00:00", "team": "hr", "tool": "list_sources", "query": "*", "outcome": "listed_8"}
+{"timestamp": "2026-12-10T16:27:58.233629+00:00", "team": "finance", "tool": "list_sources", "query": "*", "outcome": "listed_8"}
+{"timestamp": "2026-12-10T16:27:58.819897+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T16:28:00.321269+00:00", "team": "hr", "tool": "list_sources", "query": "*", "outcome": "listed_8"}
+{"timestamp": "2026-12-10T16:28:07.558725+00:00", "team": "hr", "tool": "post_ask", "query": "How many days of annual leave do employees get?", "outcome": "answered"}
+{"timestamp": "2026-12-10T16:28:43.369412+00:00", "team": "hr", "tool": "post_ask", "query": "who is donald trump ?", "outcome": "refused"}
+{"timestamp": "2026-12-10T16:28:52.380863+00:00", "team": "general", "tool": "list_sources", "query": "*", "outcome": "listed_5"}
+{"timestamp": "2026-12-10T16:28:56.083316+00:00", "team": "finance", "tool": "list_sources", "query": "*", "outcome": "listed_8"}
+{"timestamp": "2026-12-10T16:30:07.460194+00:00", "team": "general", "tool": "post_ask", "query": "test qus", "outcome": "refused"}
